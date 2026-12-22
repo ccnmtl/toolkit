@@ -33,6 +33,7 @@ USE_TZ = True
 INSTALLED_APPS += [  # noqa
     'django_bootstrap5',
     'django_extensions',
+    'debug_toolbar',
     'toolkit',
     'toolkit.main',
     'contactus'
