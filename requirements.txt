@@ -30,7 +30,7 @@ idna==3.22  # requests
 certifi==2026.11.20  # requests, sentry-sdk
 requests==2.34.2
 
-astroid==4.4.1
+astroid==4.4.2
 pylint==4.2.0
 
 six==1.17.0
